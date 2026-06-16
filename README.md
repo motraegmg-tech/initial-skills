@@ -1,6 +1,18 @@
 # initial-skills
 
-Colección de skills personalizadas para Claude Code.
+Colección de skills personalizadas para Claude Code y proyectos relacionados.
+
+## Proyectos
+
+### `motrae-app/` — MOTRAE · Steel Intelligence Platform
+
+Web app SaaS corporativa para la empresa de aceros **MOTRAE**: catálogo digital,
+control de inventario multi-sucursal, monetización de residuos (WASTE 2 VALUE),
+asistente de IA y diagnóstico de planta DELTA OPS. HTML/CSS/JS sin dependencias,
+con persistencia local y arquitectura lista para conectar a una base de datos
+real y autenticación.
+
+Cómo ejecutar y detalles: [`motrae-app/README.md`](motrae-app/README.md)
 
 ## Skills disponibles
 
